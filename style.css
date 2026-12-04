@@ -10,7 +10,7 @@ html {
 
 body {
   font-family: Arial, sans-serif;
-  background: red;
+  background: #0f172a;
   color: #f8fafc;
   line-height: 1.7;
 }
@@ -77,6 +77,77 @@ h1 {
   margin: 20px 0;
 }
 
+.hero-text {
+  color: #94a3b8;
+  max-width: 500px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+section > p {
+  color: #94a3b8;
+  max-width: 650px;
+}
+
+.button {
+  display: inline-block;
+  background: #0284c7;
+  color: white;
+  text-decoration:none;
+  padding: 12px 22px;
+  border-radius: 6px;
+}
+
+.skills, .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.skills span, .project-card {
+  background: #1e293b;
+  padding: 22px;
+  border: 1px solid #334155;
+  border-radius: 10px;
+}
+
+.skills span {
+  text-align: center;
+  color: #7dd3fc;
+}
+
+.project-card p {
+  color: #94a3b8;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #64748b;
+  border-top: 1px solid #334155;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+}
 
 
 
